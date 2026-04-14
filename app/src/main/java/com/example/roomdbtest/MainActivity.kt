@@ -25,6 +25,10 @@ class MainActivity : AppCompatActivity() {
                 val lastName = mainBinding.etLastName.text.toString()
                 val phoneNumber = mainBinding.etPhone.text.toString()
                 val address = mainBinding.etAddress.text.toString()
+
+
+
+                
 //                userViewModel.addUser(User(0, firstName, lastName, phoneNumber, address))
                 Toast.makeText(this@MainActivity, "inserted succesfully", Toast.LENGTH_SHORT).show()
                 Log.i("Details", "first name: $firstName \n last name: $lastName phone no.: $phoneNumber \n address: $address")
